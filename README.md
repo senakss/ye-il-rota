@@ -5,12 +5,24 @@ atık bırakma noktalarını haritada görüntüler, varış onayladığında pu
 **BLP211 Mobil Programlama · Proje**
 
 Sena Köse 25380101053
+ 
+## Ekranlar
+
+
+| Giriş | Ana sayfa | Ana sayfa 2 | Atık türü | Haritalar |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="giris.jpg" width="140" /> | <img src="ana_sayfa.jpg" width="140" /> | <img src="anasayfa.jpg" width="140" /> | <img src="atik_turu.jpg" width="140" /> | <img src="haritalar.jpg" width="140" /> |
+
+| Rota | Popup | Geçmiş | Hesap | Profil |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="rota.jpg" width="140" /> | <img src="popup.jpg" width="140" /> | <img src="gecmis.jpg" width="140" /> | <img src="hesap.jpg" width="140" /> | <img src="profil.jpg" width="140" /> |
 
  
 
-Uygulamanın kapsamı ve ekran akışı için [SPEC.md](SPEC.md) dosyasına bakabilirsiniz.
- 
 
+Harita karoları için ağ erişimi gerekebilir; temel uygulama akışı ve yerel durum yönetimi Flutter tarafında çalışır.
+
+ 
 ## Özellikler
 
  
@@ -28,25 +40,6 @@ Uygulamanın kapsamı ve ekran akışı için [SPEC.md](SPEC.md) dosyasına baka
 - **Profil ve tercihler:** Kullanıcı bilgileri, tema ve uygulama ayarları.
 
  
- 
-
-## Ekranlar
-
-
-| Giriş | Ana sayfa | Ana sayfa 2 | Atık türü | Haritalar |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="giris.jpg" width="140" /> | <img src="ana_sayfa.jpg" width="140" /> | <img src="anasayfa.jpg" width="140" /> | <img src="atik_turu.jpg" width="140" /> | <img src="haritalar.jpg" width="140" /> |
-
-| Rota | Popup | Geçmiş | Hesap | Profil |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="rota.jpg" width="140" /> | <img src="popup.jpg" width="140" /> | <img src="gecmis.jpg" width="140" /> | <img src="hesap.jpg" width="140" /> | <img src="profil.jpg" width="140" /> |
-
- 
-
- 
-
-Harita karoları için ağ erişimi gerekebilir; temel uygulama akışı ve yerel durum yönetimi Flutter tarafında çalışır.
-
  
 
 ## Çalıştırma
