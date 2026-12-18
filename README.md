@@ -14,7 +14,7 @@ jpg dosyaları.
 
 ## Özellikler
 
-- **Harita ve rota:** Ücretli harita API'si gerektirmeden `flutter_map` tabanlı harita üzerinden bırakma noktalarına yönlendirme.
+- **Harita ve rota:** Ücretli harita API'si gerektirmeden `flutter_map` tabanlı harita üzerinden bırakma noktalarına yönlendirme. (Başta API ile yaptım ancak süresi dolduğu ve ücrete tabii tuttuğu için flutter'ın kendi map servisni kullandım.)
 - **Atık türü seçimi:** Plastik, Cam ve Kağıt kategorilerinde seçim ve teslim akışı.
 - **Ödül ve kazanım:** Varış onayında puan ve sanal su kazanımı (örneğin 50 puan / 50 L su ödülü).
 - **Çevre etkisi özeti:** Toplam teslimat, puan ve tahmini CO₂ tasarrufu görünümü.
