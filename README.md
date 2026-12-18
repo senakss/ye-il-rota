@@ -33,19 +33,13 @@ Uygulamanın kapsamı ve ekran akışı için [SPEC.md](SPEC.md) dosyasına baka
 ## Ekranlar
 
 
-| Giriş | Ana sayfa | Ana sayfa (2) | Atık türü | Haritalar |
-
-|---|---|---|---|---|
-
-| ![Giriş](ekranlar/giris.jpg) | ![Ana sayfa](ekranlar/ana_sayfa.jpg) | ![Ana sayfa 2](ekranlar/anasayfa.jpg) | ![Atık türü](ekranlar/atik_turu.jpg) | ![Haritalar](ekranlar/haritalar.jpg) |
-
- 
+| Giriş | Ana sayfa | Ana sayfa 2 | Atık türü | Haritalar |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="giris.jpg" width="140" /> | <img src="ana_sayfa.jpg" width="140" /> | <img src="anasayfa.jpg" width="140" /> | <img src="atik_turu.jpg" width="140" /> | <img src="haritalar.jpg" width="140" /> |
 
 | Rota | Popup | Geçmiş | Hesap | Profil |
-
-|---|---|---|---|---|
-
-| ![Rota](ekranlar/rota.jpg) | ![Popup](ekranlar/popup.jpg) | ![Geçmiş](ekranlar/gecmis.jpg) | ![Hesap](ekranlar/hesap.jpg) | ![Profil](ekranlar/profil.jpg) |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="rota.jpg" width="140" /> | <img src="popup.jpg" width="140" /> | <img src="gecmis.jpg" width="140" /> | <img src="hesap.jpg" width="140" /> | <img src="profil.jpg" width="140" /> |
 
  
 
