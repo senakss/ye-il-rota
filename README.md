@@ -10,13 +10,7 @@ Uygulamanın kapsamı ve ekran akışı için [SPEC.md](SPEC.md) dosyasına baka
 
 ## Ekranlar
 
-| Harita | Atık seçimi | Varış onayı | Puan / Etki |
-|---|---|---|---|
-| ![Harita ekranı](docs/ekranlar/1_harita.png) | ![Atık seçimi](docs/ekranlar/2_atik_secimi.png) | ![Varış onayı](docs/ekranlar/3_varis.png) | ![Puan ve etki](docs/ekranlar/4_etki.png) |
-
-| Geçmiş | Profilim | Ayarlar | Karanlık mod |
-|---|---|---|---|
-| ![Geçmiş](docs/ekranlar/5_gecmis.png) | ![Profilim](docs/ekranlar/6_profil.png) | ![Ayarlar](docs/ekranlar/7_ayarlar.png) | ![Karanlık mod](docs/ekranlar/8_karanlik_mod.png) |
+jpg dosyaları.
 
 ## Özellikler
 
